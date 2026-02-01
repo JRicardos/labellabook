@@ -1,0 +1,10 @@
+{
+  "name": "LabelBook",
+  "short_name": "LabelBook",
+  "description": "Marketplace de agendamento e fidelidade para lojistas da área da beleza",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#0a0a0a",
+  "lang": "pt-BR"
+}
